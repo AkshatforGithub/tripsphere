@@ -1,26 +1,78 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-navy: #10213f;
+  --color-night: #0a1630;
+  --color-ink: #1a2b4c;
+  --color-paper: #f4f1ea;
+  --color-card: #fffdf8;
+  --color-rule: #d9d3c5;
+  --color-muted: #6b7280;
+  --color-signal: #ff6a13;
+  --color-signal-dark: #d9520a;
+  --color-go: #1f9d6b;
+  --color-stop: #d33f49;
+  --color-board: #0d1a33;
+  --color-amberlit: #ffc24b;
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html, body { background: var(--color-paper); color: var(--color-navy); }
+body { font-family: var(--font-sans); }
+:focus-visible { outline: 2px solid var(--color-signal); outline-offset: 2px; }
+
+@utility btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem;
+  min-height: 2.5rem; padding: 0.5rem 1rem; border-radius: 4px;
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  border: 1.5px solid var(--color-navy); background: transparent; color: var(--color-navy); cursor: pointer;
+  &:hover { background: var(--color-navy); color: var(--color-paper); }
+  &:disabled { opacity: 0.45; cursor: not-allowed; }
+}
+@utility btn-signal {
+  background: var(--color-signal); border-color: var(--color-signal); color: white;
+  &:hover { background: var(--color-signal-dark); border-color: var(--color-signal-dark); color: white; }
+}
+@utility btn-navy {
+  background: var(--color-navy); color: var(--color-paper);
+  &:hover { background: var(--color-ink); }
+}
+@utility input {
+  width: 100%; min-height: 2.5rem; padding: 0.45rem 0.7rem; border-radius: 4px; font-size: 0.9rem;
+  background: var(--color-card); color: var(--color-navy); border: 1.5px solid var(--color-rule);
+  &:focus { border-color: var(--color-navy); outline: none; }
+}
+@utility label {
+  display: block; font-size: 0.65rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em;
+  color: var(--color-muted); margin-bottom: 0.25rem;
+}
+@utility code {
+  font-family: var(--font-mono); letter-spacing: 0.06em;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* Ticket: a card with a perforated stub on the right (or bottom on phones). */
+.ticket {
+  position: relative; display: grid; grid-template-columns: 1fr; background: var(--color-card);
+  border: 1.5px solid var(--color-navy); border-radius: 10px; overflow: hidden;
+}
+@media (min-width: 640px) { .ticket { grid-template-columns: 1fr 13rem; } }
+.ticket-stub {
+  position: relative; padding: 1rem 1.1rem; border-top: 2px dashed var(--color-rule);
+  background: repeating-linear-gradient(135deg, transparent 0 10px, rgba(16,33,63,0.025) 10px 20px);
+}
+@media (min-width: 640px) {
+  .ticket-stub { border-top: 0; border-left: 2px dashed var(--color-rule); }
+  .ticket::before, .ticket::after {
+    content: ""; position: absolute; right: calc(13rem - 9px); width: 18px; height: 18px; border-radius: 50%;
+    background: var(--color-paper); border: 1.5px solid var(--color-navy); z-index: 1;
   }
+  .ticket::before { top: -10px; }
+  .ticket::after { bottom: -10px; }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Departure-board cells for the manager grid. */
+.board-cell {
+  font-family: var(--font-mono); font-weight: 600; text-align: center; border-radius: 3px;
+  background: #13244a; color: var(--color-amberlit); box-shadow: inset 0 -1px 0 rgba(0,0,0,0.5);
 }
