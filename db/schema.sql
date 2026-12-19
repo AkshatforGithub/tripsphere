@@ -122,6 +122,7 @@ CREATE TABLE payments (
   amount_cents  int  NOT NULL CHECK (amount_cents > 0),
   status        text NOT NULL DEFAULT 'pending' CHECK (status IN ('pending', 'succeeded', 'failed', 'refund_due', 'refunded')),
   failure       text,
+  guest         jsonb NOT NULL DEFAULT '{}',
   created_at    timestamptz NOT NULL DEFAULT now(),
   updated_at    timestamptz NOT NULL DEFAULT now()
 );
