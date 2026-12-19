@@ -75,11 +75,11 @@ export function quote(i: QuoteInput): Quote {
   return { nights: lines, subtotalCents: subtotal, discountCents: discount, taxCents: tax, totalCents: taxable + tax, currency: "EUR", ratePlan: i.ratePlan, notes };
 }
 
-/** Cancellation fee for a booking cancelled at `now`. */
-export function cancellationFee(q: Pick<Quote, "nights" | "totalCents" | "ratePlan">, checkIn: string, now: Date): number {
+/** Cancellation fee for a booking cancelled at `now`; `checkInAt` is the check-in instant at the property. */
+export function cancellationFee(q: Pick<Quote, "nights" | "totalCents" | "ratePlan">, checkInAt: Date, now: Date): number {
   const plan = RATE_PLANS[q.ratePlan];
   if (plan.freeCancelHours === null) return q.totalCents;
-  const hoursLeft = (toDate(checkIn).getTime() - now.getTime()) / 3_600_000;
+  const hoursLeft = (checkInAt.getTime() - now.getTime()) / 3_600_000;
   if (hoursLeft >= plan.freeCancelHours) return 0;
   // One night (with its share of discount and tax) is charged.
   const share = Math.round(q.totalCents / q.nights.length);
