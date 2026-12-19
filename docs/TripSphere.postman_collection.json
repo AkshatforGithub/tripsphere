@@ -1,0 +1,644 @@
+{
+  "info": {
+    "name": "TripSphere API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Travel search, room inventory and reservations. Money is integer euro cents. Dates are YYYY-MM-DD property-local nights. Errors share one shape: `{ error: { code, message, details? }, requestId }`. Every response carries `x-request-id`."
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "checkIn",
+      "value": "2027-03-09"
+    },
+    {
+      "key": "checkOut",
+      "value": "2027-03-12"
+    },
+    {
+      "key": "holdId",
+      "value": ""
+    },
+    {
+      "key": "reservationId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Operations",
+      "item": [
+        {
+          "name": "Health and database check",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/health",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "health"
+              ],
+              "query": []
+            }
+          }
+        },
+        {
+          "name": "Emails sent to guests (support/admin)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-admin"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/notifications",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "notifications"
+              ],
+              "query": []
+            }
+          }
+        },
+        {
+          "name": "Platform totals (admin)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-admin"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/admin/stats",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "admin",
+                "stats"
+              ],
+              "query": []
+            }
+          }
+        },
+        {
+          "name": "Bookings, revenue, 30-night occupancy, stay length and lead time per city",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-admin"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/analytics/destinations",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "analytics",
+                "destinations"
+              ],
+              "query": []
+            }
+          }
+        },
+        {
+          "name": "Reconcile inventory and payments (admin)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-admin"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/admin/reconcile",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "admin",
+                "reconcile"
+              ],
+              "query": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"fix\": false\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Search",
+      "item": [
+        {
+          "name": "Cities with properties",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/destinations",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "destinations"
+              ],
+              "query": []
+            }
+          }
+        },
+        {
+          "name": "Search available stays",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/search?checkIn={{checkIn}}&checkOut={{checkOut}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "search"
+              ],
+              "query": [
+                {
+                  "key": "checkIn",
+                  "value": "{{checkIn}}"
+                },
+                {
+                  "key": "checkOut",
+                  "value": "{{checkOut}}"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Property with room availability and quotes for both rate plans",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/properties/p-alfama?checkIn={{checkIn}}&checkOut={{checkOut}}&guests=2",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "properties",
+                "p-alfama"
+              ],
+              "query": [
+                {
+                  "key": "checkIn",
+                  "value": "{{checkIn}}"
+                },
+                {
+                  "key": "checkOut",
+                  "value": "{{checkOut}}"
+                },
+                {
+                  "key": "guests",
+                  "value": "2"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Holds",
+      "item": [
+        {
+          "name": "Hold a room for 10 minutes",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-maya"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/holds",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "holds"
+              ],
+              "query": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"roomTypeId\": \"r-alfama-dbl\",\n  \"checkIn\": \"{{checkIn}}\",\n  \"checkOut\": \"{{checkOut}}\",\n  \"guests\": 2,\n  \"ratePlan\": \"flex\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Hold with property, payments and reservation (owner only)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-maya"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/holds/{{holdId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "holds",
+                "{{holdId}}"
+              ],
+              "query": []
+            }
+          }
+        },
+        {
+          "name": "Release a hold early (repeatable)",
+          "request": {
+            "method": "DELETE",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-maya"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/holds/{{holdId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "holds",
+                "{{holdId}}"
+              ],
+              "query": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Payments",
+      "item": [
+        {
+          "name": "Pay for a hold in the sandbox",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-maya"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/holds/{{holdId}}/pay",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "holds",
+                "{{holdId}}",
+                "pay"
+              ],
+              "query": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"outcome\": \"succeed\",\n  \"guestName\": \"Maya Fernandes\",\n  \"guestEmail\": \"maya@example.com\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Sandbox provider callback",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/payments/callback",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "payments",
+                "callback"
+              ],
+              "query": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"eventId\": \"evt_demo_1\",\n  \"providerRef\": \"sbx_xxx\",\n  \"status\": \"succeeded\",\n  \"amountCents\": 1000\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reservations",
+      "item": [
+        {
+          "name": "List bookings visible to the caller",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-lena"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/reservations",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "reservations"
+              ],
+              "query": []
+            }
+          }
+        },
+        {
+          "name": "One booking (404 if not visible to the caller)",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-lena"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/reservations/{{reservationId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "reservations",
+                "{{reservationId}}"
+              ],
+              "query": []
+            }
+          }
+        },
+        {
+          "name": "Cancel a booking",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-lena"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/reservations/{{reservationId}}/cancel",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "reservations",
+                "{{reservationId}}",
+                "cancel"
+              ],
+              "query": []
+            }
+          }
+        },
+        {
+          "name": "Refund a cancelled booking (support/admin, repeatable)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-lena"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/reservations/{{reservationId}}/refund",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "reservations",
+                "{{reservationId}}",
+                "refund"
+              ],
+              "query": []
+            }
+          }
+        },
+        {
+          "name": "Traveler's upcoming and past trips",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-lena"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/itinerary",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "itinerary"
+              ],
+              "query": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Property inventory",
+      "item": [
+        {
+          "name": "Per-night inventory grid for the manager's property",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-omar"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/manager/inventory?from={{checkIn}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "manager",
+                "inventory"
+              ],
+              "query": [
+                {
+                  "key": "from",
+                  "value": "{{checkIn}}"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "Change rooms on sale or base rate for one night",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "content-type",
+                "value": "application/json"
+              },
+              {
+                "key": "x-demo-user",
+                "value": "u-omar"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/manager/inventory",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "api",
+                "manager",
+                "inventory"
+              ],
+              "query": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"roomTypeId\": \"r-alfama-dbl\",\n  \"night\": \"{{checkIn}}\",\n  \"total\": 5,\n  \"rateCents\": 14000\n}"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "db:setup": "node scripts/db-setup.mjs",
-    "test": "vitest run"
+    "test": "vitest run",
+    "docs:api": "node --no-warnings scripts/postman.mts"
   },
   "dependencies": {
     "next": "16.5.3",
