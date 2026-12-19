@@ -1,24 +1,22 @@
 "use client";
 import { useState } from "react";
-import { ErrorNote, Field, Shell, dow, shortDate, useAsync, useUser } from "@/components/ui";
+import { ErrorNote, Field, Shell, dow, shortDate, useAsync } from "@/components/ui";
 import { inventory, updateNight } from "@/lib/data";
-import { PROPERTIES } from "@/lib/fixtures";
 import { addDays, fmtDate, money } from "@/lib/pricing";
 
 const DAYS = 14;
 
 export default function Manager() {
-  const user = useUser();
-  const pid = user?.propertyId ?? "p-alfama";
-  const property = PROPERTIES.find((p) => p.id === pid)!;
   const [from, setFrom] = useState(fmtDate(new Date()));
-  const inv = useAsync(() => inventory(pid, from, DAYS), [pid, from]);
+  const inv = useAsync(() => inventory(undefined, from, DAYS), [from]);
+  const property = inv.data?.property;
+  const rows = inv.data?.rows;
   const [sel, setSel] = useState<{ rt: string; night: string } | null>(null);
   const [edit, setEdit] = useState({ total: "", rate: "" });
   const [err, setErr] = useState<string | null>(null);
   const [saved, setSaved] = useState(false);
 
-  const selRow = inv.data?.find((r) => r.roomType.id === sel?.rt);
+  const selRow = rows?.find((r) => r.roomType.id === sel?.rt);
   const selNight = selRow?.nights.find((n) => n.night === sel?.night);
 
   const pick = (rt: string, night: string, total: number, rateCents: number) => {
@@ -33,13 +31,13 @@ export default function Manager() {
     try { await updateNight(sel.rt, sel.night, { total, rateCents: rate }); setSaved(true); inv.reload(); } catch (e) { setErr((e as Error).message); }
   };
 
-  const nights = inv.data?.[0]?.nights ?? [];
+  const nights = rows?.[0]?.nights ?? [];
   return (
-    <Shell roles={["manager", "admin"]} wide>
+    <Shell roles={["manager"]} wide>
       <div className="flex flex-wrap items-end gap-3">
         <div className="flex-1">
-          <p className="code text-xs text-muted">{property.area.toUpperCase()} · {property.city.toUpperCase()}</p>
-          <h1 className="text-2xl font-black uppercase tracking-wide">{property.name} · Inventory</h1>
+          <p className="code text-xs text-muted">{property ? `${property.area} · ${property.city}`.toUpperCase() : "\u00a0"}</p>
+          <h1 className="text-2xl font-black uppercase tracking-wide">{property?.name ?? "Property"} · Inventory</h1>
         </div>
         <div className="flex gap-1">
           <button className="btn" onClick={() => setFrom(addDays(from, -7))} disabled={from <= fmtDate(new Date())}>← Week</button>
@@ -65,7 +63,7 @@ export default function Manager() {
             </tr>
           </thead>
           <tbody>
-            {inv.data?.map((row) => (
+            {rows?.map((row) => (
               <tr key={row.roomType.id}>
                 <td className="text-paper text-xs font-bold uppercase tracking-wider pr-2">{row.roomType.name}<span className="block code text-[10px] text-paper/50 font-normal normal-case">{row.roomType.beds}</span></td>
                 {row.nights.map((n) => {
@@ -76,7 +74,7 @@ export default function Manager() {
                       <button onClick={() => pick(row.roomType.id, n.night, n.total, n.rateCents)} aria-label={`${row.roomType.name} ${n.night}: ${free} free of ${n.total}`}
                         className={`board-cell w-full py-1.5 ${active ? "!outline-2 !outline-signal outline" : ""} ${free === 0 ? "!text-stop" : ""}`}>
                         <span className="block text-base leading-tight">{free}<span className="text-paper/40 text-[10px]">/{n.total}</span></span>
-                        <span className="block text-[9px] text-paper/55">{Math.round(n.rateCents / 100)}</span>
+                        <span className={`block text-[9px] ${n.override ? "text-signal" : "text-paper/55"}`}>{Math.round(n.rateCents / 100)}</span>
                       </button>
                     </td>
                   );
@@ -88,6 +86,7 @@ export default function Manager() {
         <div className="mt-3 flex flex-wrap gap-4 code text-[10px] text-paper/60">
           <span><span className="text-amberlit">■</span> rooms free</span>
           <span><span className="text-stop">■</span> sold out</span>
+          <span><span className="text-signal">■</span> custom rate</span>
           <span>Holds expire after 10 min and return to free.</span>
         </div>
       </div>

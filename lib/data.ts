@@ -1,238 +1,109 @@
 "use client";
-/**
- * Client data layer. For now it runs against in-browser fixture state so the screens can be reviewed;
- * every function keeps the shape of the matching API route so the pages don't change when it is wired up.
- */
-import { DEMO_USERS, PROPERTIES, ROOM_TYPES } from "./fixtures";
-import { addDays, cancellationFee, fmtDate, nightsBetween, quote } from "./pricing";
-import type { Hold, InventoryRow, Notification, Payment, Property, RatePlanCode, Reservation, RoomType, SearchResult } from "./types";
+/** Client data layer: one function per API call, used by the pages. */
 import { getDemoUser } from "./session";
+import type { Hold, InventoryRow, Notification, Property, Quote, RatePlanCode, Reservation, RoomType, SearchResult } from "./types";
 
-type State = { holds: Hold[]; reservations: Reservation[]; payments: Payment[]; notifications: Notification[]; overrides: Record<string, Record<string, number>>; totals: Record<string, Record<string, number>> };
-const KEY = "tripsphere-fixture-v1";
-const today = () => fmtDate(new Date());
-const id = (p: string) => `${p}-${Math.random().toString(36).slice(2, 10)}`;
-const refCode = () => "TS-" + Array.from({ length: 4 }, () => "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"[Math.floor(Math.random() * 32)]).join("");
-const wait = <T,>(v: T) => new Promise<T>((r) => setTimeout(() => r(v), 120));
-
-function seed(): State {
-  const t = today();
-  const mk = (ref: string, userId: string, roomTypeId: string, inOff: number, n: number, guests: number, plan: RatePlanCode): Reservation => {
-    const rt = ROOM_TYPES.find((r) => r.id === roomTypeId)!;
-    const p = PROPERTIES.find((x) => x.id === rt.propertyId)!;
-    const q = quote({ baseRateCents: rt.baseRateCents, checkIn: addDays(t, inOff), checkOut: addDays(t, inOff + n), guests, ratePlan: plan, taxPct: p.taxPct });
-    const u = DEMO_USERS.find((x) => x.id === userId)!;
-    return { id: id("res"), ref, holdId: id("hold"), userId, guestName: u.name, guestEmail: `${u.name.split(" ")[0].toLowerCase()}@example.com`, propertyId: p.id, roomTypeId, checkIn: addDays(t, inOff), checkOut: addDays(t, inOff + n), guests, ratePlan: plan, totalCents: q.totalCents, status: "confirmed", cancelFeeCents: null, refundCents: null, createdAt: new Date(Date.now() - 86400000 * 3).toISOString(), paymentRef: `sbx_${ref.slice(3).toLowerCase()}` };
-  };
-  return {
-    holds: [],
-    reservations: [
-      mk("TS-8K2Q", "u-maya", "r-gion-tatami", 21, 4, 2, "flex"),
-      mk("TS-4MPA", "u-jonas", "r-alfama-dbl", 5, 3, 2, "flex"),
-      mk("TS-Q7RD", "u-jonas", "r-alfama-loft", 9, 2, 4, "nonref"),
-      mk("TS-ZX3H", "u-maya", "r-alfama-twin", 1, 2, 2, "flex"),
-    ],
-    payments: [],
-    notifications: [{ id: id("n"), to: "maya@example.com", subject: "Booking confirmed TS-8K2Q", body: "Gion Lantern Inn · Tatami Room", createdAt: new Date(Date.now() - 86400000 * 3).toISOString() }],
-    overrides: {}, totals: {},
-  };
+export class ApiFailure extends Error {
+  constructor(public status: number, message: string, public code?: string, public details?: unknown) { super(message); }
 }
 
-function load(): State {
-  try { const s = localStorage.getItem(KEY); if (s) return JSON.parse(s); } catch {}
-  const s = seed(); save(s); return s;
+async function api<T>(path: string, opts: { method?: string; body?: unknown; headers?: Record<string, string> } = {}): Promise<T> {
+  const u = getDemoUser();
+  let res: Response;
+  try {
+    res = await fetch(path, {
+      method: opts.method ?? (opts.body !== undefined ? "POST" : "GET"),
+      headers: { "content-type": "application/json", ...(u ? { "x-demo-user": u.id } : {}), ...opts.headers },
+      body: opts.body !== undefined ? JSON.stringify(opts.body) : undefined,
+    });
+  } catch {
+    throw new ApiFailure(0, "Can't reach the server. Check your connection and try again.");
+  }
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const first = Array.isArray(data?.error?.details) ? data.error.details[0] : null;
+    const msg = data?.error?.code === "invalid_input" && first?.message ? `${first.path ? first.path + ": " : ""}${first.message}` : data?.error?.message;
+    throw new ApiFailure(res.status, msg ?? `Request failed (${res.status})`, data?.error?.code, data?.error?.details);
+  }
+  return data as T;
 }
-function save(s: State) { localStorage.setItem(KEY, JSON.stringify(s)); }
-
-function sweep(s: State) {
-  const now = Date.now();
-  for (const h of s.holds) if (h.status === "active" && new Date(h.expiresAt).getTime() < now) h.status = "expired";
-}
-
-const prop = (pid: string) => PROPERTIES.find((p) => p.id === pid)!;
-const room = (rid: string) => ROOM_TYPES.find((r) => r.id === rid)!;
-
-function nightCounts(s: State, rt: RoomType, night: string) {
-  const total = s.totals[rt.id]?.[night] ?? rt.total;
-  const held = s.holds.filter((h) => h.roomTypeId === rt.id && h.status === "active" && h.checkIn <= night && night < h.checkOut).length;
-  const booked = s.reservations.filter((r) => r.roomTypeId === rt.id && r.status === "confirmed" && r.checkIn <= night && night < r.checkOut).length;
-  return { total, held, booked };
-}
-function leftFor(s: State, rt: RoomType, checkIn: string, checkOut: string) {
-  return Math.min(...nightsBetween(checkIn, checkOut).map((n) => { const c = nightCounts(s, rt, n); return c.total - c.held - c.booked; }));
-}
-const quoteFor = (s: State, rt: RoomType, checkIn: string, checkOut: string, guests: number, ratePlan: RatePlanCode) =>
-  quote({ baseRateCents: rt.baseRateCents, checkIn, checkOut, guests, ratePlan, taxPct: prop(rt.propertyId).taxPct, overrides: s.overrides[rt.id] });
-
-function fail(message: string): never { throw new Error(message); }
-const me = () => getDemoUser() ?? fail("Sign in first");
-
-function notify(s: State, to: string, subject: string, body: string) {
-  s.notifications.unshift({ id: id("n"), to, subject, body, createdAt: new Date().toISOString() });
-}
+const qs = (o: Record<string, string | number | undefined>) =>
+  new URLSearchParams(Object.entries(o).filter(([, v]) => v !== undefined && v !== "" && v !== 0).map(([k, v]) => [k, String(v)])).toString();
 
 // ---------- traveler ----------
 export type SearchParams = { city?: string; checkIn: string; checkOut: string; guests: number; minStars?: number; maxPriceCents?: number; amenities?: string[]; sort?: "best" | "price" | "rating" };
 
-export async function cities() { return wait([...new Set(PROPERTIES.map((p) => p.city))]); }
+export async function cities() {
+  const r = await api<{ destinations: { city: string }[] }>("/api/destinations");
+  return r.destinations.map((d) => d.city);
+}
 
 export async function search(q: SearchParams): Promise<SearchResult[]> {
-  const s = load(); sweep(s);
-  const nights = nightsBetween(q.checkIn, q.checkOut).length;
-  const out: SearchResult[] = [];
-  for (const p of PROPERTIES) {
-    if (q.city && p.city !== q.city) continue;
-    if (q.minStars && p.stars < q.minStars) continue;
-    if (q.amenities?.length && !q.amenities.every((a) => p.amenities.includes(a))) continue;
-    const rooms = ROOM_TYPES.filter((r) => r.propertyId === p.id && r.maxGuests >= q.guests)
-      .map((rt) => ({ roomType: rt, left: leftFor(s, rt, q.checkIn, q.checkOut), totalCents: quoteFor(s, rt, q.checkIn, q.checkOut, q.guests, "flex").totalCents }))
-      .filter((r) => r.left > 0);
-    if (!rooms.length) continue;
-    const cheapest = Math.min(...rooms.map((r) => r.totalCents));
-    if (q.maxPriceCents && cheapest / nights > q.maxPriceCents) continue;
-    const roomsLeft = rooms.reduce((a, r) => a + r.left, 0);
-    const score = Math.round(p.rating * 20 + p.stars * 4 - (cheapest / nights / 100) * 0.08 + Math.min(roomsLeft, 5));
-    out.push({ property: p, rooms, fromNightlyCents: Math.round(cheapest / nights), totalCents: cheapest, roomsLeft, score });
-  }
-  const sort = q.sort ?? "best";
-  out.sort((a, b) => sort === "price" ? a.totalCents - b.totalCents : sort === "rating" ? b.property.rating - a.property.rating : b.score - a.score);
-  return wait(out);
+  const r = await api<{ results: SearchResult[] }>(`/api/search?${qs({
+    city: q.city, checkIn: q.checkIn, checkOut: q.checkOut, guests: q.guests, minStars: q.minStars,
+    maxPrice: q.maxPriceCents, amenities: q.amenities?.join(","), sort: q.sort, pageSize: 50,
+  })}`);
+  return r.results;
 }
 
-export async function propertyDetail(pid: string, checkIn: string, checkOut: string, guests: number) {
-  const s = load(); sweep(s);
-  const p = PROPERTIES.find((x) => x.id === pid) ?? fail("Property not found");
-  const rooms = ROOM_TYPES.filter((r) => r.propertyId === p.id).map((rt) => ({
-    roomType: rt,
-    left: leftFor(s, rt, checkIn, checkOut),
-    fits: rt.maxGuests >= guests,
-    quotes: { flex: quoteFor(s, rt, checkIn, checkOut, guests, "flex"), nonref: quoteFor(s, rt, checkIn, checkOut, guests, "nonref") },
-  }));
-  return wait({ property: p, rooms });
+export type RoomOffer = { roomType: RoomType; left: number; fits: boolean; quotes: Record<RatePlanCode, Quote> };
+export const propertyDetail = (id: string, checkIn: string, checkOut: string, guests: number) =>
+  api<{ property: Property & { timezone: string }; rooms: RoomOffer[] }>(`/api/properties/${encodeURIComponent(id)}?${qs({ checkIn, checkOut, guests })}`);
+
+export async function createHold(input: { roomTypeId: string; checkIn: string; checkOut: string; guests: number; ratePlan: RatePlanCode }) {
+  const key = `${input.roomTypeId}:${input.checkIn}:${input.checkOut}:${input.guests}:${input.ratePlan}:${Math.floor(Date.now() / 5000)}`;
+  return (await api<{ hold: Hold }>("/api/holds", { body: input, headers: { "idempotency-key": key } })).hold;
 }
 
-export async function createHold(input: { roomTypeId: string; checkIn: string; checkOut: string; guests: number; ratePlan: RatePlanCode }): Promise<Hold> {
-  const u = me(); const s = load(); sweep(s);
-  const rt = room(input.roomTypeId);
-  if (input.guests > rt.maxGuests) fail(`${rt.name} sleeps ${rt.maxGuests}`);
-  if (input.checkIn < today()) fail("Check-in is in the past");
-  if (leftFor(s, rt, input.checkIn, input.checkOut) < 1) fail("Sold out for those dates");
-  const h: Hold = { id: id("hold"), ...input, propertyId: rt.propertyId, quote: quoteFor(s, rt, input.checkIn, input.checkOut, input.guests, input.ratePlan), status: "active", expiresAt: new Date(Date.now() + 10 * 60000).toISOString(), userId: u.id };
-  s.holds.push(h); save(s);
-  return wait(h);
-}
+export type PaymentView = { id: string; providerRef: string; status: string; amountCents: number; failure: string | null };
+export const getHold = (id: string) => api<{
+  hold: Hold; property: Property; roomType: RoomType;
+  reservation: { id: string; ref: string; paymentRef: string; totalCents: number; status: string } | null; payments: PaymentView[];
+}>(`/api/holds/${id}`);
 
-export async function getHold(hid: string) {
-  const s = load(); sweep(s); save(s);
-  const h = s.holds.find((x) => x.id === hid) ?? fail("Hold not found");
-  const r = s.reservations.find((x) => x.holdId === hid) ?? null;
-  return wait({ hold: h, property: prop(h.propertyId), roomType: room(h.roomTypeId), reservation: r });
-}
+export const releaseHold = async (id: string) => (await api<{ hold: Hold }>(`/api/holds/${id}`, { method: "DELETE" })).hold;
 
-export async function releaseHold(hid: string) {
-  const s = load(); const h = s.holds.find((x) => x.id === hid) ?? fail("Hold not found");
-  if (h.status === "active") h.status = "released";
-  save(s); return wait(h);
-}
-
-export async function pay(hid: string, input: { outcome: "succeed" | "fail"; guestName: string; guestEmail: string }) {
-  const s = load(); sweep(s);
-  const h = s.holds.find((x) => x.id === hid) ?? fail("Hold not found");
-  if (h.status === "expired") fail("Hold expired, the room was released");
-  if (h.status !== "active") fail(`Hold is ${h.status}`);
-  const payment: Payment = { id: id("pay"), holdId: h.id, providerRef: `sbx_${Math.random().toString(36).slice(2, 10)}`, status: input.outcome === "succeed" ? "succeeded" : "failed", amountCents: h.quote.totalCents, createdAt: new Date().toISOString() };
-  s.payments.push(payment);
-  if (payment.status === "failed") { h.status = "released"; save(s); return wait({ payment, reservation: null }); }
-  h.status = "confirmed";
-  const r: Reservation = { id: id("res"), ref: refCode(), holdId: h.id, userId: h.userId, guestName: input.guestName, guestEmail: input.guestEmail, propertyId: h.propertyId, roomTypeId: h.roomTypeId, checkIn: h.checkIn, checkOut: h.checkOut, guests: h.guests, ratePlan: h.ratePlan, totalCents: h.quote.totalCents, status: "confirmed", cancelFeeCents: null, refundCents: null, createdAt: new Date().toISOString(), paymentRef: payment.providerRef };
-  s.reservations.push(r);
-  notify(s, r.guestEmail, `Booking confirmed ${r.ref}`, `${prop(r.propertyId).name} · ${room(r.roomTypeId).name} · ${r.checkIn} → ${r.checkOut}`);
-  save(s); return wait({ payment, reservation: r });
-}
+export const pay = (id: string, input: { outcome: "succeed" | "fail" | "timeout"; guestName: string; guestEmail: string }) =>
+  api<{ outcome: string; duplicate: boolean; payment: PaymentView; reservation: { id: string; ref: string } | null }>(`/api/holds/${id}/pay`, { body: input });
 
 export type TripView = Reservation & { property: Property; roomType: RoomType; feeIfCancelledCents: number };
-const view = (s: State, r: Reservation): TripView => {
-  const rt = room(r.roomTypeId);
-  const q = quoteFor(s, rt, r.checkIn, r.checkOut, r.guests, r.ratePlan);
-  return { ...r, property: prop(r.propertyId), roomType: rt, feeIfCancelledCents: cancellationFee({ ...q, totalCents: r.totalCents }, r.checkIn, new Date()) };
-};
 
 export async function myTrips(): Promise<TripView[]> {
-  const u = me(); const s = load();
-  return wait(s.reservations.filter((r) => r.userId === u.id).sort((a, b) => a.checkIn.localeCompare(b.checkIn)).map((r) => view(s, r)));
+  const r = await api<{ upcoming: TripView[]; past: TripView[] }>("/api/itinerary");
+  return [...r.upcoming, ...r.past];
 }
 
-export async function cancelReservation(rid: string) {
-  const u = me(); const s = load();
-  const r = s.reservations.find((x) => x.id === rid) ?? fail("Reservation not found");
-  if (r.userId !== u.id && u.role === "traveler") fail("Not your booking");
-  if (r.status !== "confirmed") fail(`Booking is ${r.status}`);
-  const v = view(s, r);
-  r.status = "cancelled"; r.cancelFeeCents = v.feeIfCancelledCents; r.refundCents = r.totalCents - v.feeIfCancelledCents;
-  notify(s, r.guestEmail, `Booking cancelled ${r.ref}`, `Fee ${r.cancelFeeCents / 100} EUR, refund ${r.refundCents / 100} EUR`);
-  save(s); return wait(view(s, r));
-}
+export const cancelReservation = async (id: string) => (await api<{ reservation: TripView }>(`/api/reservations/${id}/cancel`, { method: "POST" })).reservation;
 
 // ---------- manager ----------
-export async function inventory(pid: string, from: string, days: number): Promise<InventoryRow[]> {
-  const s = load(); sweep(s);
-  return wait(ROOM_TYPES.filter((r) => r.propertyId === pid).map((rt) => ({
-    roomType: rt,
-    nights: Array.from({ length: days }, (_, i) => {
-      const night = addDays(from, i);
-      return { night, ...nightCounts(s, rt, night), rateCents: s.overrides[rt.id]?.[night] ?? rt.baseRateCents };
-    }),
-  })));
-}
+export const inventory = (propertyId: string | undefined, from: string, days: number) =>
+  api<{ property: { id: string; name: string; city: string; area: string; timezone: string }; rows: (InventoryRow & { nights: (InventoryRow["nights"][number] & { override: boolean })[] })[] }>(
+    `/api/manager/inventory?${qs({ propertyId, from, days })}`);
 
-export async function updateNight(rtId: string, night: string, patch: { total?: number; rateCents?: number }) {
-  const s = load(); const rt = room(rtId); const c = nightCounts(s, rt, night);
-  if (patch.total !== undefined) {
-    if (patch.total < c.held + c.booked) fail(`Can't go below ${c.held + c.booked} (held + booked)`);
-    (s.totals[rtId] ??= {})[night] = patch.total;
-  }
-  if (patch.rateCents !== undefined) {
-    if (patch.rateCents < 1000) fail("Rate must be at least €10");
-    (s.overrides[rtId] ??= {})[night] = patch.rateCents;
-  }
-  save(s); return wait(true);
-}
+export const updateNight = (roomTypeId: string, night: string, patch: { total?: number; rateCents?: number }) =>
+  api("/api/manager/inventory", { method: "PATCH", body: { roomTypeId, night, ...patch } });
 
-export async function propertyReservations(pid: string): Promise<TripView[]> {
-  const s = load();
-  return wait(s.reservations.filter((r) => r.propertyId === pid).sort((a, b) => a.checkIn.localeCompare(b.checkIn)).map((r) => view(s, r)));
-}
+export const propertyReservations = async () => (await api<{ reservations: TripView[] }>("/api/reservations?pageSize=100")).reservations;
 
 // ---------- support / admin ----------
 export async function lookup(ref: string): Promise<TripView | null> {
-  const s = load(); const r = s.reservations.find((x) => x.ref.toUpperCase() === ref.trim().toUpperCase());
-  return wait(r ? view(s, r) : null);
+  const r = await api<{ reservations: TripView[] }>(`/api/reservations?${qs({ ref: ref.trim() })}`);
+  return r.reservations[0] ?? null;
 }
+export const refund = async (id: string) => (await api<{ reservation: TripView }>(`/api/reservations/${id}/refund`, { method: "POST" })).reservation;
+export const notifications = async () => (await api<{ notifications: Notification[] }>("/api/notifications")).notifications;
+export const allReservations = async () => (await api<{ reservations: TripView[] }>("/api/reservations?pageSize=25")).reservations;
 
-export async function refund(rid: string) {
-  const s = load(); const r = s.reservations.find((x) => x.id === rid) ?? fail("Reservation not found");
-  if (r.status !== "cancelled") fail("Only cancelled bookings can be refunded");
-  r.status = "refunded";
-  notify(s, r.guestEmail, `Refund issued ${r.ref}`, `${(r.refundCents ?? 0) / 100} EUR back to the card on file`);
-  save(s); return wait(view(s, r));
-}
+export type Stats = { properties: number; roomTypes: number; confirmed: number; cancelled: number; activeHolds: number; revenueCents: number; refundDue: number };
+export type DestinationStat = { city: string; bookings: number; cancellations: number; revenueCents: number; avgNights: number | null; avgLeadDays: number | null; bookedNights30: number; roomNights30: number; occupancyPct30: number };
+export const platformStats = () => api<Stats>("/api/admin/stats");
+export const destinationStats = async () => (await api<{ destinations: DestinationStat[] }>("/api/analytics/destinations")).destinations;
 
-export async function notifications() { return wait(load().notifications); }
-
-export async function allReservations(): Promise<TripView[]> {
-  const s = load(); return wait([...s.reservations].reverse().map((r) => view(s, r)));
-}
-
-export async function platformStats() {
-  const s = load(); sweep(s);
-  const conf = s.reservations.filter((r) => r.status === "confirmed");
-  return wait({
-    properties: PROPERTIES.length, roomTypes: ROOM_TYPES.length,
-    confirmed: conf.length, cancelled: s.reservations.filter((r) => r.status !== "confirmed").length,
-    activeHolds: s.holds.filter((h) => h.status === "active").length,
-    revenueCents: conf.reduce((a, r) => a + r.totalCents, 0),
-    byCity: [...new Set(PROPERTIES.map((p) => p.city))].map((city) => ({ city, bookings: conf.filter((r) => prop(r.propertyId).city === city).length })),
-  });
-}
-
-export function resetFixtures() { localStorage.removeItem(KEY); }
+export type ReconcileReport = {
+  fixed: boolean;
+  inventoryDrift: { roomTypeId: string; night: string; held: number; booked: number; expectedHeld: number; expectedBooked: number }[];
+  stuckPayments: { id: string; providerRef: string }[];
+  refundDue: { id: string; providerRef: string; amountCents: number; failure: string }[];
+  paidWithoutBooking: { id: string; providerRef: string }[];
+};
+export const reconcile = (fix: boolean) => api<ReconcileReport>("/api/admin/reconcile", { body: { fix } });

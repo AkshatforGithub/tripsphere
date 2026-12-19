@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { Art, Empty, ErrorNote, Field, Kv, Shell, cityCode, shortDate, useAsync } from "@/components/ui";
 import { cities, search, type SearchParams } from "@/lib/data";
-import { AMENITIES } from "@/lib/fixtures";
+import { AMENITIES } from "@/lib/demo";
 import { addDays, fmtDate, money, nightsBetween } from "@/lib/pricing";
 
 const start = addDays(fmtDate(new Date()), 14);

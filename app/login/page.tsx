@@ -1,6 +1,6 @@
 "use client";
 import { useRouter } from "next/navigation";
-import { DEMO_USERS } from "@/lib/fixtures";
+import { DEMO_USERS } from "@/lib/demo";
 import { homeFor, setDemoUser } from "@/lib/session";
 
 const ROLE_COPY: Record<string, string> = {
@@ -48,7 +48,7 @@ export default function Login() {
               ))}
             </ul>
           </div>
-          <div className="ticket-stub !border-l-0 !border-t-2 code text-[11px] text-muted flex justify-between">
+          <div className="border-t-2 border-dashed border-rule px-5 py-3 code text-[11px] text-muted flex justify-between">
             <span>DEMO ACCOUNTS</span><span>NO PASSWORD</span>
           </div>
         </div>

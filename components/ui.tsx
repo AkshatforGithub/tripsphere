@@ -104,7 +104,7 @@ export function Kv({ k, v, accent }: { k: string; v: ReactNode; accent?: boolean
   return (
     <div className="flex items-baseline justify-between gap-3 py-0.5">
       <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-muted">{k}</span>
-      <span className={`code text-sm font-semibold ${accent ? "text-signal" : ""}`}>{v}</span>
+      <span className={`code text-sm font-semibold truncate min-w-0 ${accent ? "text-signal" : ""}`} title={typeof v === "string" ? v : undefined}>{v}</span>
     </div>
   );
 }

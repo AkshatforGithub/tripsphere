@@ -14,7 +14,7 @@ export default function Support() {
 
   const find = async (value = ref) => {
     setErr(null);
-    if (!/^TS-[A-Z0-9]{4}$/i.test(value.trim())) { setFound(undefined); return setErr("Refs look like TS-8K2Q."); }
+    if (!/^TS-[A-Z0-9]{4,8}$/i.test(value.trim())) { setFound(undefined); return setErr("Refs look like TS-8K2Q."); }
     setFound(await lookup(value));
   };
   const act = async (fn: () => Promise<TripView>) => {

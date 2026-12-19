@@ -42,5 +42,5 @@ export type Reservation = {
 export type Payment = { id: string; holdId: string; providerRef: string; status: "succeeded" | "failed"; amountCents: number; createdAt: string };
 export type Notification = { id: string; to: string; subject: string; body: string; createdAt: string };
 
-export type InventoryNight = { night: string; total: number; held: number; booked: number; rateCents: number };
+export type InventoryNight = { night: string; total: number; held: number; booked: number; rateCents: number; override?: boolean };
 export type InventoryRow = { roomType: RoomType; nights: InventoryNight[] };

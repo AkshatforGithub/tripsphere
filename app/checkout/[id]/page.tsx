@@ -20,7 +20,7 @@ export default function Checkout() {
   const name = guest?.name ?? user?.name ?? "";
   const email = guest?.email ?? (user ? `${user.name.split(" ")[0].toLowerCase()}@example.com` : "");
 
-  const submit = async (outcome: "succeed" | "fail") => {
+  const submit = async (outcome: "succeed" | "fail" | "timeout") => {
     setErr(null);
     if (name.trim().length < 2) return setErr("Enter the lead guest's name.");
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return setErr("Enter a valid email for the confirmation.");
@@ -103,6 +103,7 @@ export default function Checkout() {
                 <div className="mt-4 flex flex-wrap gap-2">
                   <button className="btn btn-signal" disabled={busy} onClick={() => submit("succeed")}>{busy ? "Processing…" : `Pay ${money(d.hold.quote.totalCents)}`}</button>
                   <button className="btn" disabled={busy} onClick={() => submit("fail")}>Simulate decline</button>
+                  <button className="btn" disabled={busy} onClick={() => submit("timeout")}>Simulate timeout</button>
                   <button className="btn ml-auto !border-stop !text-stop hover:!bg-stop hover:!text-white" disabled={busy}
                     onClick={async () => { await releaseHold(id); await h.reload(); }}>Release hold</button>
                 </div>
