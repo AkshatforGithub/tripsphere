@@ -23,7 +23,8 @@ export const pct = (cents: number, p: number) => Math.round((cents * p) / 100);
 export const toDate = (d: string) => new Date(`${d}T00:00:00Z`);
 export const fmtDate = (d: Date) => d.toISOString().slice(0, 10);
 export const addDays = (d: string, n: number) => { const x = toDate(d); x.setUTCDate(x.getUTCDate() + n); return fmtDate(x); };
-export const isIsoDate = (d: unknown): d is string => typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d) && fmtDate(toDate(d)) === d;
+export const isIsoDate = (d: unknown): d is string =>
+  typeof d === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(toDate(d).getTime()) && fmtDate(toDate(d)) === d;
 
 export function nightsBetween(checkIn: string, checkOut: string): string[] {
   const out: string[] = [];
