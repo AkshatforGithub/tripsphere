@@ -1,0 +1,1833 @@
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00000.jpg'
+duration 0.0312
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00001.jpg'
+duration 0.0312
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00002.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00003.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00004.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00005.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00006.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00007.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00008.jpg'
+duration 0.0312
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00009.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00010.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00011.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00012.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00013.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00014.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00015.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00016.jpg'
+duration 0.0341
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00017.jpg'
+duration 0.0313
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00018.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00019.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00020.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00021.jpg'
+duration 0.0351
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00022.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00023.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00024.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00025.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00026.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00027.jpg'
+duration 0.0319
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00028.jpg'
+duration 0.0351
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00029.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00030.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00031.jpg'
+duration 0.0326
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00032.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00033.jpg'
+duration 0.0326
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00034.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00035.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00036.jpg'
+duration 0.0341
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00037.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00038.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00039.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00040.jpg'
+duration 0.0315
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00041.jpg'
+duration 0.0348
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00042.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00043.jpg'
+duration 0.0362
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00044.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00045.jpg'
+duration 0.0304
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00046.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00047.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00048.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00049.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00050.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00051.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00052.jpg'
+duration 0.0326
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00053.jpg'
+duration 0.0348
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00054.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00055.jpg'
+duration 0.0318
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00056.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00057.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00058.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00059.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00060.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00061.jpg'
+duration 0.0342
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00062.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00063.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00064.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00065.jpg'
+duration 0.0010
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00067.jpg'
+duration 0.0282
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00068.jpg'
+duration 0.0341
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00069.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00070.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00071.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00072.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00073.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00074.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00075.jpg'
+duration 0.0348
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00076.jpg'
+duration 0.0284
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00077.jpg'
+duration 0.0315
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00078.jpg'
+duration 0.0350
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00079.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00080.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00081.jpg'
+duration 0.0320
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00082.jpg'
+duration 0.0355
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00083.jpg'
+duration 0.0306
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00084.jpg'
+duration 0.0353
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00085.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00086.jpg'
+duration 0.0362
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00087.jpg'
+duration 0.0287
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00088.jpg'
+duration 0.0375
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00089.jpg'
+duration 0.0303
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00090.jpg'
+duration 0.0362
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00091.jpg'
+duration 0.0299
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00092.jpg'
+duration 0.0360
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00093.jpg'
+duration 0.0311
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00094.jpg'
+duration 0.0361
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00095.jpg'
+duration 0.0297
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00096.jpg'
+duration 0.0385
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00097.jpg'
+duration 0.0295
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00098.jpg'
+duration 0.0361
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00099.jpg'
+duration 0.0302
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00100.jpg'
+duration 0.0364
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00101.jpg'
+duration 0.0302
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00102.jpg'
+duration 0.0354
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00103.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00104.jpg'
+duration 0.0319
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00105.jpg'
+duration 0.0350
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00106.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00107.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00108.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00109.jpg'
+duration 0.0315
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00110.jpg'
+duration 0.0381
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00111.jpg'
+duration 0.0288
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00112.jpg'
+duration 0.0350
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00113.jpg'
+duration 0.0319
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00114.jpg'
+duration 0.0361
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00115.jpg'
+duration 0.0665
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00116.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00117.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00118.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00119.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00120.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00121.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00122.jpg'
+duration 0.0313
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00123.jpg'
+duration 0.0353
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00124.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00125.jpg'
+duration 0.0318
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00126.jpg'
+duration 0.0349
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00127.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00128.jpg'
+duration 0.0314
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00129.jpg'
+duration 0.0361
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00130.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00131.jpg'
+duration 0.0315
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00132.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00133.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00134.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00135.jpg'
+duration 0.0355
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00136.jpg'
+duration 0.0320
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00137.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00138.jpg'
+duration 0.0307
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00139.jpg'
+duration 0.0353
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00140.jpg'
+duration 0.0326
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00141.jpg'
+duration 0.0352
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00142.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00143.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00144.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00145.jpg'
+duration 0.0371
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00146.jpg'
+duration 0.0291
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00147.jpg'
+duration 0.0355
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00148.jpg'
+duration 0.0313
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00149.jpg'
+duration 0.0357
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00150.jpg'
+duration 0.0311
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00151.jpg'
+duration 0.0364
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00152.jpg'
+duration 0.0310
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00153.jpg'
+duration 0.0355
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00154.jpg'
+duration 0.0315
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00155.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00156.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00157.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00158.jpg'
+duration 0.0309
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00159.jpg'
+duration 0.0370
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00160.jpg'
+duration 0.0308
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00161.jpg'
+duration 0.0359
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00162.jpg'
+duration 0.0315
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00163.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00164.jpg'
+duration 0.0303
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00165.jpg'
+duration 0.0367
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00166.jpg'
+duration 0.0320
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00167.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00168.jpg'
+duration 0.0326
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00169.jpg'
+duration 0.0344
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00170.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00171.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00172.jpg'
+duration 0.0362
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00173.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00174.jpg'
+duration 0.0010
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00176.jpg'
+duration 0.0287
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00177.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00178.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00179.jpg'
+duration 0.0303
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00180.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00181.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00182.jpg'
+duration 0.0304
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00183.jpg'
+duration 0.0359
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00184.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00185.jpg'
+duration 0.0305
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00186.jpg'
+duration 0.0365
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00187.jpg'
+duration 0.0299
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00188.jpg'
+duration 0.0349
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00189.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00190.jpg'
+duration 0.0349
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00191.jpg'
+duration 0.0306
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00192.jpg'
+duration 0.0350
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00193.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00194.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00195.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00196.jpg'
+duration 0.0348
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00197.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00198.jpg'
+duration 0.0359
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00199.jpg'
+duration 0.0302
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00200.jpg'
+duration 0.0356
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00201.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00202.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00203.jpg'
+duration 0.0305
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00204.jpg'
+duration 0.0355
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00205.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00206.jpg'
+duration 0.0308
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00207.jpg'
+duration 0.0349
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00208.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00209.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00210.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00211.jpg'
+duration 0.0344
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00212.jpg'
+duration 0.0302
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00213.jpg'
+duration 0.0361
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00214.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00215.jpg'
+duration 0.0344
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00216.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00217.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00218.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00219.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00220.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00221.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00222.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00223.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00224.jpg'
+duration 0.0315
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00225.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00226.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00227.jpg'
+duration 0.0344
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00228.jpg'
+duration 0.0308
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00229.jpg'
+duration 0.0348
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00230.jpg'
+duration 0.0510
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00231.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00232.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00233.jpg'
+duration 0.0314
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00234.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00235.jpg'
+duration 0.0320
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00236.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00237.jpg'
+duration 0.0355
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00238.jpg'
+duration 0.0309
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00239.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00240.jpg'
+duration 0.0320
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00241.jpg'
+duration 0.0352
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00242.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00243.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00244.jpg'
+duration 0.0326
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00245.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00246.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00247.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00248.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00249.jpg'
+duration 0.0362
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00250.jpg'
+duration 0.0300
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00251.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00252.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00253.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00254.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00255.jpg'
+duration 0.0310
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00256.jpg'
+duration 0.0350
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00257.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00258.jpg'
+duration 0.0362
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00259.jpg'
+duration 0.0295
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00260.jpg'
+duration 0.0360
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00261.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00262.jpg'
+duration 0.0362
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00263.jpg'
+duration 0.0315
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00264.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00265.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00266.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00267.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00268.jpg'
+duration 0.0312
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00269.jpg'
+duration 0.0362
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00270.jpg'
+duration 0.0304
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00271.jpg'
+duration 0.0351
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00272.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00273.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00274.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00275.jpg'
+duration 0.0342
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00276.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00277.jpg'
+duration 0.0353
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00278.jpg'
+duration 0.0312
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00279.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00280.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00281.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00282.jpg'
+duration 0.0375
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00283.jpg'
+duration 0.0010
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00285.jpg'
+duration 0.0306
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00286.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00287.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00288.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00289.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00290.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00291.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00292.jpg'
+duration 0.0342
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00293.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00294.jpg'
+duration 0.0299
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00295.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00296.jpg'
+duration 0.0302
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00297.jpg'
+duration 0.0174
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00298.jpg'
+duration 0.0176
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00299.jpg'
+duration 0.0157
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00300.jpg'
+duration 0.0181
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00301.jpg'
+duration 0.0153
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00302.jpg'
+duration 0.0163
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00303.jpg'
+duration 0.0172
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00304.jpg'
+duration 0.0161
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00305.jpg'
+duration 0.0187
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00306.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00307.jpg'
+duration 0.0170
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00308.jpg'
+duration 0.0166
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00309.jpg'
+duration 0.0164
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00310.jpg'
+duration 0.0164
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00311.jpg'
+duration 0.0154
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00312.jpg'
+duration 0.0193
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00313.jpg'
+duration 0.0152
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00314.jpg'
+duration 0.0170
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00315.jpg'
+duration 0.0161
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00316.jpg'
+duration 0.0160
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00317.jpg'
+duration 0.0174
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00318.jpg'
+duration 0.0161
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00319.jpg'
+duration 0.0175
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00320.jpg'
+duration 0.0155
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00321.jpg'
+duration 0.0179
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00322.jpg'
+duration 0.0166
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00323.jpg'
+duration 0.0165
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00324.jpg'
+duration 0.0171
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00325.jpg'
+duration 0.0164
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00326.jpg'
+duration 0.0158
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00327.jpg'
+duration 0.0177
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00328.jpg'
+duration 0.0160
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00329.jpg'
+duration 0.0168
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00330.jpg'
+duration 0.0163
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00331.jpg'
+duration 0.0171
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00332.jpg'
+duration 0.0170
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00333.jpg'
+duration 0.0168
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00334.jpg'
+duration 0.0175
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00335.jpg'
+duration 0.0149
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00336.jpg'
+duration 0.0172
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00337.jpg'
+duration 0.0171
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00338.jpg'
+duration 0.0161
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00339.jpg'
+duration 0.0170
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00340.jpg'
+duration 0.0164
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00341.jpg'
+duration 0.0174
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00342.jpg'
+duration 0.0163
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00343.jpg'
+duration 0.0168
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00344.jpg'
+duration 0.0162
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00345.jpg'
+duration 0.0158
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00346.jpg'
+duration 0.0178
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00347.jpg'
+duration 0.0160
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00348.jpg'
+duration 0.0165
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00349.jpg'
+duration 0.0171
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00350.jpg'
+duration 0.0166
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00351.jpg'
+duration 0.0166
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00352.jpg'
+duration 0.0167
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00353.jpg'
+duration 0.0361
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00354.jpg'
+duration 0.0307
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00355.jpg'
+duration 0.0172
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00356.jpg'
+duration 0.0161
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00357.jpg'
+duration 0.0175
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00358.jpg'
+duration 0.0151
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00359.jpg'
+duration 0.0176
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00360.jpg'
+duration 0.0179
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00361.jpg'
+duration 0.0148
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00362.jpg'
+duration 0.0176
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00363.jpg'
+duration 0.0168
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00364.jpg'
+duration 0.0162
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00365.jpg'
+duration 0.0170
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00366.jpg'
+duration 0.0155
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00367.jpg'
+duration 0.0170
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00368.jpg'
+duration 0.0165
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00369.jpg'
+duration 0.0169
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00370.jpg'
+duration 0.0160
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00371.jpg'
+duration 0.0172
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00372.jpg'
+duration 0.0173
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00373.jpg'
+duration 0.0161
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00374.jpg'
+duration 0.0180
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00375.jpg'
+duration 0.0154
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00376.jpg'
+duration 0.0160
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00377.jpg'
+duration 0.0187
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00378.jpg'
+duration 0.0157
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00379.jpg'
+duration 0.0170
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00380.jpg'
+duration 0.0173
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00381.jpg'
+duration 0.0152
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00382.jpg'
+duration 0.0171
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00383.jpg'
+duration 0.0167
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00384.jpg'
+duration 0.0177
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00385.jpg'
+duration 0.0161
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00386.jpg'
+duration 0.0159
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00387.jpg'
+duration 0.0171
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00388.jpg'
+duration 0.0163
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00389.jpg'
+duration 0.0175
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00390.jpg'
+duration 0.0165
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00391.jpg'
+duration 0.0162
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00392.jpg'
+duration 0.0164
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00393.jpg'
+duration 0.0174
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00394.jpg'
+duration 0.0166
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00395.jpg'
+duration 0.0151
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00396.jpg'
+duration 0.0174
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00397.jpg'
+duration 0.0164
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00398.jpg'
+duration 0.0168
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00399.jpg'
+duration 0.0172
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00400.jpg'
+duration 0.0164
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00401.jpg'
+duration 0.0169
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00402.jpg'
+duration 0.0154
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00403.jpg'
+duration 0.0177
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00404.jpg'
+duration 0.0166
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00405.jpg'
+duration 0.0163
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00406.jpg'
+duration 0.0171
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00407.jpg'
+duration 0.0163
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00408.jpg'
+duration 0.0163
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00409.jpg'
+duration 0.0184
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00410.jpg'
+duration 0.0157
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00411.jpg'
+duration 0.0173
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00412.jpg'
+duration 0.0168
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00413.jpg'
+duration 0.0159
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00414.jpg'
+duration 0.0182
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00415.jpg'
+duration 0.0155
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00416.jpg'
+duration 0.0168
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00417.jpg'
+duration 0.0162
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00418.jpg'
+duration 0.0169
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00419.jpg'
+duration 0.0168
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00420.jpg'
+duration 0.0156
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00421.jpg'
+duration 0.0173
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00422.jpg'
+duration 0.0163
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00423.jpg'
+duration 0.0162
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00424.jpg'
+duration 0.0180
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00425.jpg'
+duration 0.0161
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00426.jpg'
+duration 0.0165
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00427.jpg'
+duration 0.0168
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00428.jpg'
+duration 0.0169
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00429.jpg'
+duration 0.0162
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00430.jpg'
+duration 0.0165
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00431.jpg'
+duration 0.0168
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00432.jpg'
+duration 0.0163
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00433.jpg'
+duration 0.0184
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00434.jpg'
+duration 0.0160
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00435.jpg'
+duration 0.0160
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00436.jpg'
+duration 0.0165
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00437.jpg'
+duration 0.0367
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00438.jpg'
+duration 0.0341
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00439.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00440.jpg'
+duration 0.0349
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00441.jpg'
+duration 0.0312
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00442.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00443.jpg'
+duration 0.0342
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00444.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00445.jpg'
+duration 0.0353
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00446.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00447.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00448.jpg'
+duration 0.0308
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00449.jpg'
+duration 0.0010
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00451.jpg'
+duration 0.0319
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00452.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00453.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00454.jpg'
+duration 0.0357
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00455.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00456.jpg'
+duration 0.0341
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00457.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00458.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00459.jpg'
+duration 0.0351
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00460.jpg'
+duration 0.0326
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00461.jpg'
+duration 0.0310
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00462.jpg'
+duration 0.0341
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00463.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00464.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00465.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00466.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00467.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00468.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00469.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00470.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00471.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00472.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00473.jpg'
+duration 0.0344
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00474.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00475.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00476.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00477.jpg'
+duration 0.0309
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00478.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00479.jpg'
+duration 0.0344
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00480.jpg'
+duration 0.0351
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00481.jpg'
+duration 0.0295
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00482.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00483.jpg'
+duration 0.0357
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00484.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00485.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00486.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00487.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00488.jpg'
+duration 0.0356
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00489.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00490.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00491.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00492.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00493.jpg'
+duration 0.0349
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00494.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00495.jpg'
+duration 0.0344
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00496.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00497.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00498.jpg'
+duration 0.0341
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00499.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00500.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00501.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00502.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00503.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00504.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00505.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00506.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00507.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00508.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00509.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00510.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00511.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00512.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00513.jpg'
+duration 0.0353
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00514.jpg'
+duration 0.0320
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00515.jpg'
+duration 0.0326
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00516.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00517.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00518.jpg'
+duration 0.0350
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00519.jpg'
+duration 0.0314
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00520.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00521.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00522.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00523.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00524.jpg'
+duration 0.0314
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00525.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00526.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00527.jpg'
+duration 0.0168
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00528.jpg'
+duration 0.0174
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00529.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00530.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00531.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00532.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00533.jpg'
+duration 0.0170
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00534.jpg'
+duration 0.0175
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00535.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00536.jpg'
+duration 0.0318
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00537.jpg'
+duration 0.0175
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00538.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00539.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00540.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00541.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00542.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00543.jpg'
+duration 0.0010
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00545.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00546.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00547.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00548.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00549.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00550.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00551.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00552.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00553.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00554.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00555.jpg'
+duration 0.0344
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00556.jpg'
+duration 0.0342
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00557.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00558.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00559.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00560.jpg'
+duration 0.0342
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00561.jpg'
+duration 0.0342
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00562.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00563.jpg'
+duration 0.0342
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00564.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00565.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00566.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00567.jpg'
+duration 0.0342
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00568.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00569.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00570.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00571.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00572.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00573.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00574.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00575.jpg'
+duration 0.0344
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00576.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00577.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00578.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00579.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00580.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00581.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00582.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00583.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00584.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00585.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00586.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00587.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00588.jpg'
+duration 0.0341
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00589.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00590.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00591.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00592.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00593.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00594.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00595.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00596.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00597.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00598.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00599.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00600.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00601.jpg'
+duration 0.0349
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00602.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00603.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00604.jpg'
+duration 0.0320
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00605.jpg'
+duration 0.0357
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00606.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00607.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00608.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00609.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00610.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00611.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00612.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00613.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00614.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00615.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00616.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00617.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00618.jpg'
+duration 0.0307
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00619.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00620.jpg'
+duration 0.0342
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00621.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00622.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00623.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00624.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00625.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00626.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00627.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00628.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00629.jpg'
+duration 0.0320
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00630.jpg'
+duration 0.0391
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00631.jpg'
+duration 0.0277
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00632.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00633.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00634.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00635.jpg'
+duration 0.0010
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00637.jpg'
+duration 0.0292
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00638.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00639.jpg'
+duration 0.0357
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00640.jpg'
+duration 0.0308
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00641.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00642.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00643.jpg'
+duration 0.0358
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00644.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00645.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00646.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00647.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00648.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00649.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00650.jpg'
+duration 0.0304
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00651.jpg'
+duration 0.0298
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00652.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00653.jpg'
+duration 0.0371
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00654.jpg'
+duration 0.0282
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00655.jpg'
+duration 0.0360
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00656.jpg'
+duration 0.0307
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00657.jpg'
+duration 0.0351
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00658.jpg'
+duration 0.0355
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00659.jpg'
+duration 0.0304
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00660.jpg'
+duration 0.0352
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00661.jpg'
+duration 0.0308
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00662.jpg'
+duration 0.0351
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00663.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00664.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00665.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00666.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00667.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00668.jpg'
+duration 0.0318
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00669.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00670.jpg'
+duration 0.0303
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00671.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00672.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00673.jpg'
+duration 0.0365
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00674.jpg'
+duration 0.0304
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00675.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00676.jpg'
+duration 0.0314
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00677.jpg'
+duration 0.0358
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00678.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00679.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00680.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00681.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00682.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00683.jpg'
+duration 0.0356
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00684.jpg'
+duration 0.0307
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00685.jpg'
+duration 0.0396
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00686.jpg'
+duration 0.0276
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00687.jpg'
+duration 0.0361
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00688.jpg'
+duration 0.0305
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00689.jpg'
+duration 0.0348
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00690.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00691.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00692.jpg'
+duration 0.0309
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00693.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00694.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00695.jpg'
+duration 0.0354
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00696.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00697.jpg'
+duration 0.0299
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00698.jpg'
+duration 0.0342
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00699.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00700.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00701.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00702.jpg'
+duration 0.0344
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00703.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00704.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00705.jpg'
+duration 0.0312
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00706.jpg'
+duration 0.0366
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00707.jpg'
+duration 0.0298
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00708.jpg'
+duration 0.0359
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00709.jpg'
+duration 0.0319
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00710.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00711.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00712.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00713.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00714.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00715.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00716.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00717.jpg'
+duration 0.0313
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00718.jpg'
+duration 0.0352
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00719.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00720.jpg'
+duration 0.0307
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00721.jpg'
+duration 0.0354
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00722.jpg'
+duration 0.0326
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00723.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00724.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00725.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00726.jpg'
+duration 0.0352
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00727.jpg'
+duration 0.0299
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00728.jpg'
+duration 0.0360
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00729.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00730.jpg'
+duration 0.0349
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00731.jpg'
+duration 0.0318
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00732.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00733.jpg'
+duration 0.0341
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00734.jpg'
+duration 0.0315
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00735.jpg'
+duration 0.0358
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00736.jpg'
+duration 0.0301
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00737.jpg'
+duration 0.0348
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00738.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00739.jpg'
+duration 0.0010
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00741.jpg'
+duration 0.0300
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00742.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00743.jpg'
+duration 0.0341
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00744.jpg'
+duration 0.0318
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00745.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00746.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00747.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00748.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00749.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00750.jpg'
+duration 0.0349
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00751.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00752.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00753.jpg'
+duration 0.0310
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00754.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00755.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00756.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00757.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00758.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00759.jpg'
+duration 0.0293
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00760.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00761.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00762.jpg'
+duration 0.0352
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00763.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00764.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00765.jpg'
+duration 0.0305
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00766.jpg'
+duration 0.0363
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00767.jpg'
+duration 0.0309
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00768.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00769.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00770.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00771.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00772.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00773.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00774.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00775.jpg'
+duration 0.0354
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00776.jpg'
+duration 0.0313
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00777.jpg'
+duration 0.0350
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00778.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00779.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00780.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00781.jpg'
+duration 0.0320
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00782.jpg'
+duration 0.0352
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00783.jpg'
+duration 0.0320
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00784.jpg'
+duration 0.0352
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00785.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00786.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00787.jpg'
+duration 0.0356
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00788.jpg'
+duration 0.0305
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00789.jpg'
+duration 0.0358
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00790.jpg'
+duration 0.0353
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00791.jpg'
+duration 0.0310
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00792.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00793.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00794.jpg'
+duration 0.0309
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00795.jpg'
+duration 0.0365
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00796.jpg'
+duration 0.0312
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00797.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00798.jpg'
+duration 0.0319
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00799.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00800.jpg'
+duration 0.0348
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00801.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00802.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00803.jpg'
+duration 0.0320
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00804.jpg'
+duration 0.0342
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00805.jpg'
+duration 0.0341
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00806.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00807.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00808.jpg'
+duration 0.0311
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00809.jpg'
+duration 0.0351
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00810.jpg'
+duration 0.0367
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00811.jpg'
+duration 0.0301
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00812.jpg'
+duration 0.0352
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00813.jpg'
+duration 0.0303
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00814.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00815.jpg'
+duration 0.0316
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00816.jpg'
+duration 0.0350
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00817.jpg'
+duration 0.0348
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00818.jpg'
+duration 0.0312
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00819.jpg'
+duration 0.0010
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00821.jpg'
+duration 0.0300
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00822.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00823.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00824.jpg'
+duration 0.0344
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00825.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00826.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00827.jpg'
+duration 0.0318
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00828.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00829.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00830.jpg'
+duration 0.0348
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00831.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00832.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00833.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00834.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00835.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00836.jpg'
+duration 0.0309
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00837.jpg'
+duration 0.0352
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00838.jpg'
+duration 0.0358
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00839.jpg'
+duration 0.0308
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00840.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00841.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00842.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00843.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00844.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00845.jpg'
+duration 0.0307
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00846.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00847.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00848.jpg'
+duration 0.0346
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00849.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00850.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00851.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00852.jpg'
+duration 0.0361
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00853.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00854.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00855.jpg'
+duration 0.0318
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00856.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00857.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00858.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00859.jpg'
+duration 0.0317
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00860.jpg'
+duration 0.0351
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00861.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00862.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00863.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00864.jpg'
+duration 0.0312
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00865.jpg'
+duration 0.0336
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00866.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00867.jpg'
+duration 0.0326
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00868.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00869.jpg'
+duration 0.0315
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00870.jpg'
+duration 0.0339
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00871.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00872.jpg'
+duration 0.0354
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00873.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00874.jpg'
+duration 0.0326
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00875.jpg'
+duration 0.0332
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00876.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00877.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00878.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00879.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00880.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00881.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00882.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00883.jpg'
+duration 0.0334
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00884.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00885.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00886.jpg'
+duration 0.0341
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00887.jpg'
+duration 0.0315
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00888.jpg'
+duration 0.0349
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00889.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00890.jpg'
+duration 0.0306
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00891.jpg'
+duration 0.0353
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00892.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00893.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00894.jpg'
+duration 0.0328
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00895.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00896.jpg'
+duration 0.0353
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00897.jpg'
+duration 0.0321
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00898.jpg'
+duration 0.0333
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00899.jpg'
+duration 0.0318
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00900.jpg'
+duration 0.0337
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00901.jpg'
+duration 0.0348
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00902.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00903.jpg'
+duration 0.0340
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00904.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00905.jpg'
+duration 0.0323
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00906.jpg'
+duration 0.0343
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00907.jpg'
+duration 0.0325
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00908.jpg'
+duration 0.0324
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00909.jpg'
+duration 0.0361
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00910.jpg'
+duration 0.0308
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00911.jpg'
+duration 0.0345
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00912.jpg'
+duration 0.0338
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00913.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00914.jpg'
+duration 0.0350
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00915.jpg'
+duration 0.0327
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00916.jpg'
+duration 0.0322
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00917.jpg'
+duration 0.0347
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00918.jpg'
+duration 0.0330
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00919.jpg'
+duration 0.0331
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00920.jpg'
+duration 0.0335
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00921.jpg'
+duration 0.0329
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00922.jpg'
+duration 0.0348
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00923.jpg'
+duration 0.0010
+file '/home/akshat/Documents/All Projects/11-tripsphere/docs/frames/00923.jpg'

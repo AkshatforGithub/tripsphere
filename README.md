@@ -2,7 +2,7 @@
 
 Travel search, hotel inventory and reservations. Travelers search stays in Lisbon, Kyoto and Cape Town, compare rooms and rate plans, hold a room for ten minutes, pay through a sandbox provider, and cancel or review their trips. Property managers run a per-night inventory board, support agents look up bookings and issue refunds, and admins see destination analytics and run reconciliation.
 
-**Live:** _added after deploy_
+**Live:** https://tripsphere-iota-eight.vercel.app
 
 ## Stack
 
@@ -156,5 +156,5 @@ lib/inventory.ts     manager inventory board
 lib/analytics.ts     stats, destination analytics, reconciliation
 db/                  schema.sql, seed.sql
 tests/               vitest suites
-docs/                Postman collection, PDF, demo video
+docs/                Postman collection, TripSphere.pdf, TripSphere-demo.mp4
 ```
